@@ -83,11 +83,11 @@ Every round's reproduction commands are in its code's own docstrings/comments; r
   (including the four-tier memory model and the convergence-weighted routing-confidence design
   that fixed the permanence defect), and the adversarial "verify everything, assume nothing"
   discipline this whole repo was built under.
-- **Claude (Anthropic) / Astra** — independent verification of every claim in this repo against
-  source (re-running code cold, hash-checking archives, diffing regenerated output against
-  shipped logs), and the specific design proposals for the router-permanence fix.
-- **Sol and BitLab** — the engineering and experimentation that produced every script in this
-  repo, across all seven rounds.
+- **Claude (Anthropic)** — independent verification of every claim in this repo against source
+  (re-running code cold, hash-checking archives, diffing regenerated output against shipped
+  logs), and the specific design proposals for the router-permanence fix.
+- **Sol, Astra, and BitLab** — the engineering and experimentation that produced every script in
+  this repo, across all seven rounds.
 
 ## License
 
